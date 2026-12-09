@@ -1,0 +1,12 @@
+package com.atguigu.schedule.dao;
+
+import com.atguigu.schedule.pojo.SysUser;
+
+public interface SysUserDao {
+    /**
+     * 向数据库中增加一条用户记录的方法
+     * @param sysUser 要增加的记录的username和user_pwd，字段以SysUser实体类对象的形式接收
+     * @return 增加成功返回1，增加失败返回0
+     */
+    int addSysUser(SysUser sysUser);
+}
