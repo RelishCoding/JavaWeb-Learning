@@ -16,4 +16,9 @@ public class SysUserServiceImpl implements SysUserService {
         // 调用DAO层的方法，将sysUser信息存入数据库
         return userDao.addSysUser(sysUser);
     }
+
+    @Override
+    public SysUser findByUsername(String username) {
+        return userDao.findByUsername(username);
+    }
 }
